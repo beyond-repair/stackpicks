@@ -28,3 +28,9 @@ A comparison site. The live site compares VPN plans (NordVPN, Surfshark and Expr
 - Contact email for everything: atomic.dream.labs@gmail.com.
 - Nothing goes live or is sent until Scrutinizer passes it. Reviews: beyond-repair/adl-operations, governance/REVIEWS.md.
 - Verified revenue across all products: $0.
+
+## Operating state checked Dec 23, 2026, about 2:03 AM ET (read-only)
+- This repository is public on GitHub. The line under the title saying "Private product repository" and the rule "Private repository. Keep it private" are out of date.
+- Live site https://adl-stackpicks.vercel.app returns HTTP 200 and shows the VPN comparison (NordVPN, Surfshark, ExpressVPN).
+- How it makes money: NordVPN affiliate commission. The NordVPN affiliate link on the live page redirects (HTTP 302) to NordVPN with the affiliate id. Surfshark and ExpressVPN links are plain links, not affiliate links. It does not need the Stripe key.
+- Verified revenue: $0.
