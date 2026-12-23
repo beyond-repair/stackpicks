@@ -1,0 +1,41 @@
+[
+  {
+    "slug": "nordvpn",
+    "name": "NordVPN",
+    "url": "https://nordvpn.com/",
+    "tagline": "A popular VPN with apps for phones, computers and more.",
+    "price": "Basic plan shown at $2.99/month, billed as $80.73 for the first 27 months; the page says it renews at $139.08/year.",
+    "facts": [
+      "Protects up to 10 devices at once.",
+      "Lists 6,800+ servers in 225+ locations, a no-logs policy and unlimited bandwidth."
+    ],
+    "source": "https://nordvpn.com/pricing/",
+    "best": "You want a well-known VPN and are comparing first-term price against the renewal price."
+  },
+  {
+    "slug": "surfshark",
+    "name": "Surfshark",
+    "url": "https://surfshark.com/",
+    "tagline": "A budget-friendly VPN sold with optional security extras.",
+    "price": "Starter plan shown at $2.09/month with 3 extra months; the pricing page lists a 30-day money-back guarantee.",
+    "facts": [
+      "Starter plan includes the VPN plus extras such as Alternative ID and scam protection.",
+      "One plan is listed as available for US residents except New York State."
+    ],
+    "source": "https://surfshark.com/pricing",
+    "best": "You want the lowest listed monthly price and extras bundled in."
+  },
+  {
+    "slug": "expressvpn",
+    "name": "ExpressVPN",
+    "url": "https://www.expressvpn.com/",
+    "tagline": "A premium VPN with servers in many countries.",
+    "price": "Basic plan shown at $2.99/month, billed as $83.72 for the first 28 months; the page says it then auto-renews at $99.95 annually.",
+    "facts": [
+      "Lists servers in 126 countries, audited privacy and up to 14 devices.",
+      "Lists a 30-day money-back guarantee for new users."
+    ],
+    "source": "https://www.expressvpn.com/order",
+    "best": "You want more simultaneous devices and a lower listed renewal price."
+  }
+]

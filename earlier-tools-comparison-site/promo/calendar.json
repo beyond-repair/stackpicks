@@ -1,0 +1,166 @@
+{
+  "rows": [
+    {
+      "day": 1,
+      "date": "Mon Dec 14",
+      "x": "Free invoice generator that runs in your browser: add line items, discount and tax, then print or save as PDF. Nothing is uploaded or stored. https://adl-stackpicks.vercel.app/tools/invoice-generator.html",
+      "pinTitle": "Free invoice generator (print or save as PDF)",
+      "pinDesc": "Fill in your details, add line items, discount and tax, then print or save as PDF. Runs in your browser; nothing is uploaded.",
+      "pinLink": "https://adl-stackpicks.vercel.app/tools/invoice-generator.html"
+    },
+    {
+      "day": 2,
+      "date": "Tue Dec 15",
+      "x": "Business tools with a free plan, per their own pricing pages (checked Dec 12): QuickBooks Free allows 2 invoices a month. Systeme.io Free: 2,000 contacts. Kit Free: up to 10,000 subscribers. https://adl-stackpicks.vercel.app/guides/free-plans-compared.html",
+      "pinTitle": null,
+      "pinDesc": null,
+      "pinLink": null
+    },
+    {
+      "day": 3,
+      "date": "Wed Dec 16",
+      "x": "Shared, managed WordPress or managed cloud hosting? A short guide with examples from Hostinger, Kinsta and Cloudways pricing pages. https://adl-stackpicks.vercel.app/guides/hosting-types-explained.html",
+      "pinTitle": "Shared vs managed WordPress vs cloud hosting: which to pick",
+      "pinDesc": "A plain-English guide to the three common hosting types, with examples from vendor pricing pages and a quick rule of thumb.",
+      "pinLink": "https://adl-stackpicks.vercel.app/guides/hosting-types-explained.html"
+    },
+    {
+      "day": 4,
+      "date": "Thu Dec 17",
+      "x": "FreshBooks vs QuickBooks for a freelancer: FreshBooks Lite lists invoices to 5 clients; QuickBooks has a Free tier limited to 2 invoices a month. Plan limits matter more than the headline price. https://adl-stackpicks.vercel.app/compare/freshbooks-vs-quickbooks.html",
+      "pinTitle": null,
+      "pinDesc": null,
+      "pinLink": null
+    },
+    {
+      "day": 5,
+      "date": "Fri Dec 18",
+      "x": "How much do your tools cost per year? Add up monthly and yearly subscriptions in a free calculator. Runs in your browser. https://adl-stackpicks.vercel.app/tools/stack-cost-calculator.html",
+      "pinTitle": "Add up your business software costs",
+      "pinDesc": "Free calculator: list your tools, mix monthly and yearly prices, and see your total per month and per year.",
+      "pinLink": "https://adl-stackpicks.vercel.app/tools/stack-cost-calculator.html"
+    },
+    {
+      "day": 6,
+      "date": "Sat Dec 19",
+      "x": "Check the renewal price. Hostinger's own page shows its intro price next to 'Renews at $10.99/mo'. Same habit applies to any hosting: compare what you pay after the first term. https://adl-stackpicks.vercel.app/category/hosting.html",
+      "pinTitle": null,
+      "pinDesc": null,
+      "pinLink": null
+    },
+    {
+      "day": 7,
+      "date": "Sun Dec 20",
+      "x": "Free invoice template for Excel and Google Sheets: client look-up, line items, optional tax, prints on one page. Download, no sign-up. https://adl-stackpicks.vercel.app/finance-kit.html",
+      "pinTitle": "Free invoice template for Excel and Google Sheets",
+      "pinDesc": "Download a printable invoice spreadsheet with client look-up, line items, discount and optional tax. No sign-up.",
+      "pinLink": "https://adl-stackpicks.vercel.app/finance-kit.html"
+    },
+    {
+      "day": 8,
+      "date": "Mon Dec 21",
+      "x": "Systeme.io vs Kit for a small email list: Systeme.io's free plan lists 2,000 contacts and unlimited emails; Kit's free plan lists up to 10,000 subscribers. Check the limits that match your list. https://adl-stackpicks.vercel.app/compare/systeme-io-vs-kit.html",
+      "pinTitle": null,
+      "pinDesc": null,
+      "pinLink": null
+    },
+    {
+      "day": 9,
+      "date": "Tue Dec 22",
+      "x": "Hiring your first employee? Gusto lists $49/month plus $6 per person on its Simple plan; Plus is $80 plus $12 per person. Per-person pricing adds up, so model it first. https://adl-stackpicks.vercel.app/review/gusto.html",
+      "pinTitle": "How to choose payroll software for a small business",
+      "pinDesc": "Questions to ask before picking payroll software, with plan prices taken from the vendor page.",
+      "pinLink": "https://adl-stackpicks.vercel.app/review/gusto.html"
+    },
+    {
+      "day": 10,
+      "date": "Wed Dec 23",
+      "x": "Cloudways vs Kinsta: you pick the cloud provider and server size on Cloudways; Kinsta sells WordPress plans by number of installs. Different ways to buy the same job. https://adl-stackpicks.vercel.app/compare/cloudways-vs-kinsta.html",
+      "pinTitle": null,
+      "pinDesc": null,
+      "pinLink": null
+    },
+    {
+      "day": 11,
+      "date": "Thu Dec 24",
+      "x": "Shopify vs Webflow: Shopify is built around selling products; Webflow has a free plan on a webflow.io subdomain so you can try the design tools first. https://adl-stackpicks.vercel.app/compare/shopify-vs-webflow.html",
+      "pinTitle": "Shopify vs Webflow: which one fits your project",
+      "pinDesc": "Compare the two on who each suits, plan facts from vendor pages and what to check before paying.",
+      "pinLink": "https://adl-stackpicks.vercel.app/compare/shopify-vs-webflow.html"
+    },
+    {
+      "day": 12,
+      "date": "Fri Dec 25",
+      "x": "(Holiday: optional skip) 5 questions before choosing invoicing software: how many clients, how many invoices a month, does an accountant need access, how do clients pay, is the price promotional? https://adl-stackpicks.vercel.app/category/accounting.html",
+      "pinTitle": null,
+      "pinDesc": null,
+      "pinLink": null
+    },
+    {
+      "day": 13,
+      "date": "Sat Dec 26",
+      "x": "Building a spreadsheet kit for freelancers: invoice tracker with automatic Paid/Open/Overdue status, expense and mileage logs and a monthly profit summary. Free invoice template is available now. https://adl-stackpicks.vercel.app/finance-kit.html",
+      "pinTitle": "Freelancer finance spreadsheet: preview",
+      "pinDesc": "Invoice tracker, expense and mileage logs and a monthly profit summary for Excel and Google Sheets. Free invoice template available.",
+      "pinLink": "https://adl-stackpicks.vercel.app/finance-kit.html"
+    },
+    {
+      "day": 14,
+      "date": "Sun Dec 27",
+      "x": "Two weeks of tools for freelancers: free invoice generator, cost calculator, free-plan comparison and hosting guide, all with sources and dates. https://adl-stackpicks.vercel.app",
+      "pinTitle": null,
+      "pinDesc": null,
+      "pinLink": null
+    }
+  ],
+  "dirs": [
+    [
+      "SaaSHub",
+      "https://www.saashub.com/submit",
+      "Free per its submit page ('our free marketing tool')",
+      "Best for the invoice generator and cost calculator as tools. Check its rules for comparison sites."
+    ],
+    [
+      "Uneed",
+      "https://www.uneed.best/submit-a-tool",
+      "Submission page loads without an account; pricing tiers not verified",
+      "Submit the free invoice generator as a tool; confirm whether the free tier is enough."
+    ],
+    [
+      "Product Hunt",
+      "https://www.producthunt.com/",
+      "Not verified by me (page did not load in my check)",
+      "Fits the free invoice generator better than an affiliate site. Needs your own account."
+    ],
+    [
+      "AlternativeTo",
+      "https://alternativeto.net/",
+      "Not verified (page did not load in my check)",
+      "Only fits software products; the invoice generator might qualify."
+    ],
+    [
+      "BetaList",
+      "https://betalist.com/",
+      "Not verified (page did not load in my check)",
+      "Aimed at early-stage startups; likely a weak fit."
+    ],
+    [
+      "Indie Hackers",
+      "https://www.indiehackers.com/",
+      "Free to read and post; account needed",
+      "Share the build story and the tools, not just links. Read its posting guidelines."
+    ],
+    [
+      "Pinterest business account",
+      "https://business.pinterest.com/",
+      "Free business account per Pinterest's page",
+      "Pins of the free templates and guides link back to the site. One seller reports Pinterest as a major traffic source (cartmango.com); unproven for this site."
+    ],
+    [
+      "Hacker News (Show HN)",
+      "https://news.ycombinator.com/showhn.html",
+      "Free to post; account needed",
+      "Only for things people can try, such as the invoice generator. Read the Show HN rules first."
+    ]
+  ]
+}

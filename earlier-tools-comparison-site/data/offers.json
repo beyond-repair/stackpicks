@@ -1,0 +1,416 @@
+[
+  {
+    "slug": "freshbooks",
+    "name": "FreshBooks",
+    "category": "accounting",
+    "homepage": "https://www.freshbooks.com/",
+    "tagline": "Invoicing and bookkeeping built around freelancers and service businesses.",
+    "bestFor": "Freelancers and small service businesses that bill clients by project or hour.",
+    "summary": "FreshBooks is cloud accounting software centred on sending invoices, tracking time and expenses, and getting paid. It is aimed at people who sell services rather than inventory.",
+    "pros": [
+      "Invoice-first design that suits client billing",
+      "Lists several ways for clients to pay, including Cash App Pay and Apple Pay",
+      "30-day money-back guarantee advertised"
+    ],
+    "cons": [
+      "Paid subscription; check current plan limits",
+      "Less suited to complex inventory or multi-entity accounting",
+      "Number of billable clients can affect which plan you need"
+    ],
+    "program": {
+      "network": "FreshBooks program (reported via PartnerStack in secondary sources)",
+      "commission": "Reported: up to $200 per paid referral",
+      "cookie": "See program terms",
+      "approval": "Application and approval by FreshBooks",
+      "sourceUrl": "https://www.freshbooks.com/policies/affiliate-program"
+    },
+    "facts": [
+      {
+        "text": "The Lite plan is listed at $23/month, with an 80%-off-for-3-months offer showing $4.60/month. Lite includes invoices to 5 clients, real-time expense tracking and estimates.",
+        "source": "https://www.freshbooks.com/pricing"
+      },
+      {
+        "text": "Payment methods listed include credit and debit cards, ACH bank transfer, Apple Pay, Google Pay, Cash App Pay and Buy Now, Pay Later. The page advertises a 30-day money-back guarantee.",
+        "source": "https://www.freshbooks.com/pricing"
+      },
+      {
+        "text": "Add-ons are priced separately: team members $11/month per user and Advanced Payments $20/month.",
+        "source": "https://www.freshbooks.com/pricing"
+      }
+    ],
+    "checked": "2026-12-12",
+    "pricingUrl": "https://www.freshbooks.com/pricing"
+  },
+  {
+    "slug": "quickbooks",
+    "name": "QuickBooks Online",
+    "category": "accounting",
+    "homepage": "https://quickbooks.intuit.com/",
+    "tagline": "Widely used cloud accounting with a large accountant ecosystem.",
+    "bestFor": "Small businesses that want mainstream accounting software their accountant probably already knows.",
+    "summary": "QuickBooks Online is a cloud accounting platform covering invoicing, expenses, banking feeds and reporting. It is one of the most commonly used small-business accounting tools.",
+    "pros": [
+      "Free tier exists (limited to 2 invoices per month)",
+      "Broad bookkeeping and reporting features",
+      "Plans list access for accountants"
+    ],
+    "cons": [
+      "Subscription cost can be more than a solo freelancer needs",
+      "More features means more setup",
+      "Plans and add-ons change; check current tiers"
+    ],
+    "program": {
+      "network": "Intuit product referral program",
+      "commission": "Reported: $25 to $300 per sale depending on product",
+      "cookie": "See program terms",
+      "approval": "Application and approval by Intuit; program territory stated as United States",
+      "sourceUrl": "https://quickbooks.intuit.com/partners/qbbusinessaffiliates"
+    },
+    "facts": [
+      {
+        "text": "The pricing page lists a Free tier at $0/month that allows sending 2 invoices per month.",
+        "source": "https://quickbooks.intuit.com/pricing/"
+      },
+      {
+        "text": "Simple Start is listed at $38/month (a promotional $19/month is shown) and Essentials at $85/month (promotional $42.50/month, 3 users).",
+        "source": "https://quickbooks.intuit.com/pricing/"
+      }
+    ],
+    "checked": "2026-12-12",
+    "pricingUrl": "https://quickbooks.intuit.com/pricing/"
+  },
+  {
+    "slug": "gusto",
+    "name": "Gusto",
+    "category": "accounting",
+    "homepage": "https://gusto.com/",
+    "tagline": "Payroll and HR tools for US small businesses.",
+    "bestFor": "US businesses that have employees or contractors to pay and want payroll handled in software.",
+    "summary": "Gusto is a payroll and HR platform for small businesses in the United States, covering running payroll, tax filings and employee benefits administration.",
+    "pros": [
+      "Unlimited payrolls and tax filings on the entry plan",
+      "Contractor invoice management on the Plus plan",
+      "Useful once you hire your first employee"
+    ],
+    "cons": [
+      "United States focus",
+      "Not needed if you have no one to pay",
+      "Priced per company plus per person; check current plans"
+    ],
+    "program": {
+      "network": "Gusto partner/affiliate program",
+      "commission": "Reported: $50 to $200 per sale (secondary source, 2024)",
+      "cookie": "Reported 120 days (secondary source)",
+      "approval": "Application and approval; US region",
+      "sourceUrl": "https://uppromote.com/affiliate-directory/gusto/"
+    },
+    "facts": [
+      {
+        "text": "Simple plan: $49/month plus $6/month per person, with unlimited payrolls and tax filings and payments, for basic payroll in one state.",
+        "source": "https://gusto.com/product/pricing"
+      },
+      {
+        "text": "Plus plan: $80/month plus $12/month per person, adding time tracking and scheduling, multi-state payroll and contractor invoice management. A higher tier is listed at $180/month plus $22 per person.",
+        "source": "https://gusto.com/product/pricing"
+      }
+    ],
+    "checked": "2026-12-12",
+    "pricingUrl": "https://gusto.com/product/pricing"
+  },
+  {
+    "slug": "cloudways",
+    "name": "Cloudways",
+    "category": "hosting",
+    "homepage": "https://www.cloudways.com/",
+    "tagline": "Managed hosting on top of cloud providers, for people comfortable with a bit of tech.",
+    "bestFor": "Developers and agencies who want cloud servers without managing every layer themselves.",
+    "summary": "Cloudways provides a managed layer over cloud infrastructure so you can deploy WordPress and other PHP apps on servers from major cloud providers without doing all server administration yourself.",
+    "pros": [
+      "Choice of underlying provider: DigitalOcean, Vultr, Linode, Amazon or Google clouds",
+      "Managed server layer reduces admin work",
+      "Hourly rate shown alongside the monthly price"
+    ],
+    "cons": [
+      "More decisions than basic shared hosting (provider, location, server size)",
+      "You choose and size the server yourself",
+      "Cost depends on the server size you pick"
+    ],
+    "program": {
+      "network": "Cloudways program",
+      "commission": "Reported: up to $125 per sale, or $30 plus 7% lifetime (hybrid model)",
+      "cookie": "Reported 90 days",
+      "approval": "Application and approval",
+      "sourceUrl": "https://www.linkjolt.io/saas-affiliate-programs/cloudways"
+    },
+    "facts": [
+      {
+        "text": "Servers run on DigitalOcean, Vultr, Linode and also Amazon and Google clouds, which you choose.",
+        "source": "https://www.cloudways.com/en/pricing.php"
+      },
+      {
+        "text": "Pricing is shown as monthly plans with an equivalent hourly rate, for example a $20/month plan shown at $0.0298 per hour and a $30/month plan at $0.0446 per hour.",
+        "source": "https://www.cloudways.com/en/pricing.php"
+      }
+    ],
+    "checked": "2026-12-12",
+    "pricingUrl": "https://www.cloudways.com/en/pricing.php"
+  },
+  {
+    "slug": "kinsta",
+    "name": "Kinsta",
+    "category": "hosting",
+    "homepage": "https://kinsta.com/",
+    "tagline": "Premium managed WordPress hosting.",
+    "bestFor": "Businesses running WordPress sites where speed, support and managed upkeep matter more than the lowest price.",
+    "summary": "Kinsta is a managed hosting provider focused on WordPress sites, handling server setup, caching and maintenance tasks so site owners can concentrate on content.",
+    "pros": [
+      "Specialised in WordPress",
+      "Managed environment with less server upkeep",
+      "Positioned for performance-sensitive sites"
+    ],
+    "cons": [
+      "Higher price than entry-level shared hosting",
+      "WordPress-focused; not a general-purpose host",
+      "Plan limits (visits, storage) apply; check current tiers"
+    ],
+    "program": {
+      "network": "In-house (Kinsta)",
+      "commission": "Reported: $50 to $500 one-time plus 10% monthly recurring",
+      "cookie": "Reported 60 days",
+      "approval": "Application and approval",
+      "sourceUrl": "https://scoutner.com/programs/kinsta"
+    },
+    "facts": [
+      {
+        "text": "The Business plan shown starts at $35/month for 1 WordPress install, 10GB storage, 20GB bandwidth per month and 125GB CDN bandwidth, with 14-day backup retention.",
+        "source": "https://kinsta.com/pricing/"
+      },
+      {
+        "text": "The page lists unlimited free migrations and 24/7 human support in 8 languages.",
+        "source": "https://kinsta.com/pricing/"
+      }
+    ],
+    "checked": "2026-12-12",
+    "pricingUrl": "https://kinsta.com/pricing/"
+  },
+  {
+    "slug": "hostinger",
+    "name": "Hostinger",
+    "category": "hosting",
+    "homepage": "https://www.hostinger.com/",
+    "tagline": "Budget-friendly web hosting and website tools.",
+    "bestFor": "Beginners and small sites that want an inexpensive starting point.",
+    "summary": "Hostinger offers shared hosting, VPS plans and a website builder at entry-level prices, aimed at individuals and small businesses getting their first site online.",
+    "pros": [
+      "Low entry price point",
+      "Beginner-friendly control panel",
+      "Range from shared hosting to VPS"
+    ],
+    "cons": [
+      "Shared plans have limited resources",
+      "Introductory prices usually differ from renewal prices; check both",
+      "Not aimed at heavy-traffic or specialised workloads"
+    ],
+    "program": {
+      "network": "Hostinger affiliate/partner programs",
+      "commission": "Not verified here; confirm on the program page",
+      "cookie": "Not verified",
+      "approval": "Application; see eligibility criteria",
+      "sourceUrl": "https://www.hostinger.com/support/affiliates-and-referrals/"
+    },
+    "facts": [
+      {
+        "text": "The page shows an introductory price and a different renewal price; its own example reads 'Today you pay $95.52 for 48 months. Renews at $10.99/mo for 12 months.'",
+        "source": "https://www.hostinger.com/web-hosting"
+      },
+      {
+        "text": "It states that Premium, Unlimited and Pro plans include a free domain when ordered for one year or longer, plus a free SSL certificate and free website migration.",
+        "source": "https://www.hostinger.com/web-hosting"
+      }
+    ],
+    "checked": "2026-12-12",
+    "pricingUrl": "https://www.hostinger.com/web-hosting"
+  },
+  {
+    "slug": "shopify",
+    "name": "Shopify",
+    "category": "builders",
+    "homepage": "https://www.shopify.com/",
+    "tagline": "Online store platform for selling products.",
+    "bestFor": "Anyone launching or scaling an online store.",
+    "summary": "Shopify is a hosted ecommerce platform that provides storefronts, checkout, payments tooling and an app marketplace for merchants.",
+    "pros": [
+      "Purpose-built for online stores",
+      "Large app and theme ecosystem",
+      "Hosted, so no server management"
+    ],
+    "cons": [
+      "Monthly plan plus app and payment fees can add up",
+      "Customisation beyond themes may need a developer",
+      "Overkill for a simple brochure site"
+    ],
+    "program": {
+      "network": "Impact",
+      "commission": "See program terms (secondary sources report a bounty per paid merchant signup)",
+      "cookie": "See program terms",
+      "approval": "Active website, established audience, original content and ecommerce-related experience are listed as requirements",
+      "sourceUrl": "https://help.shopify.com/en/affiliates/about"
+    },
+    "facts": [
+      {
+        "text": "Basic is listed at $29/month billed yearly or $39/month billed monthly, with card rates from 2.9% + 30 cents.",
+        "source": "https://www.shopify.com/pricing"
+      },
+      {
+        "text": "The page advertises a trial: 3 days free, then $1/month for 3 months.",
+        "source": "https://www.shopify.com/pricing"
+      }
+    ],
+    "checked": "2026-12-12",
+    "pricingUrl": "https://www.shopify.com/pricing"
+  },
+  {
+    "slug": "webflow",
+    "name": "Webflow",
+    "category": "builders",
+    "homepage": "https://webflow.com/",
+    "tagline": "Visual website builder with design control and a CMS.",
+    "bestFor": "Designers and marketers who want custom-designed sites without hand-coding.",
+    "summary": "Webflow combines a visual designer, a CMS and hosting so teams can build and publish custom websites with fine control over layout and interactions.",
+    "pros": [
+      "High design control without writing all the code",
+      "Built-in CMS for content-driven sites",
+      "Free plan lets you build before paying"
+    ],
+    "cons": [
+      "Steeper learning curve than simple builders",
+      "Free plan publishes to a webflow.io subdomain; check which plan you need for your own domain",
+      "Plan costs rise with features and sites"
+    ],
+    "program": {
+      "network": "Webflow affiliate program",
+      "commission": "Webflow states 50% of a referred customer's first subscription for up to 12 months",
+      "cookie": "See program terms",
+      "approval": "Apply on Webflow's affiliate page",
+      "sourceUrl": "https://webflow.com/solutions/affiliates"
+    },
+    "facts": [
+      {
+        "text": "A Free plan exists, publishing to a free webflow.io subdomain (for example mysite.webflow.io); upgrading unlocks more features.",
+        "source": "https://webflow.com/pricing"
+      }
+    ],
+    "checked": "2026-12-12",
+    "pricingUrl": "https://webflow.com/pricing"
+  },
+  {
+    "slug": "systeme-io",
+    "name": "Systeme.io",
+    "category": "builders",
+    "homepage": "https://systeme.io/",
+    "tagline": "All-in-one funnels, email and course tool.",
+    "bestFor": "Solo creators who want funnels, email and courses in one tool.",
+    "summary": "Systeme.io bundles sales funnels, email marketing, simple websites and online-course hosting into one platform aimed at solo entrepreneurs.",
+    "pros": [
+      "Free plan listed with 2,000 contacts, 3 funnels and 1 course",
+      "Unlimited email sends and 0% transaction fees stated on all plans",
+      "Funnels, email and courses in one account"
+    ],
+    "cons": [
+      "All-in-one tools trade depth for breadth",
+      "Less design freedom than dedicated site builders",
+      "Check current plan limits before committing"
+    ],
+    "program": {
+      "network": "In-house (Systeme.io)",
+      "commission": "Systeme.io states 60% recurring commission on referred customers' payments",
+      "cookie": "See program terms",
+      "approval": "Reported as free to join with no application (confirm on their page)",
+      "sourceUrl": "https://systeme.io/affiliate-program"
+    },
+    "facts": [
+      {
+        "text": "Free plan: 2,000 contacts, 3 sales funnels, 1 course. Startup is $17/month (5,000 contacts), Webinar $47/month (10,000 contacts), Unlimited $97/month.",
+        "source": "https://systeme.io/pricing"
+      },
+      {
+        "text": "All plans are stated to include unlimited email sends, unlimited sub-accounts and 0% transaction fees.",
+        "source": "https://systeme.io/pricing"
+      }
+    ],
+    "checked": "2026-12-12",
+    "pricingUrl": "https://systeme.io/pricing"
+  },
+  {
+    "slug": "kit",
+    "name": "Kit (formerly ConvertKit)",
+    "category": "marketing",
+    "homepage": "https://kit.com/",
+    "tagline": "Email marketing built for creators.",
+    "bestFor": "Bloggers, newsletter writers and course creators building an email list.",
+    "summary": "Kit is an email marketing platform for creators, offering sign-up forms, email sequences, automations and ways to sell digital products to a list.",
+    "pros": [
+      "Free plan listed for up to 10,000 subscribers",
+      "Creator-focused workflow",
+      "Tools for selling digital products to subscribers"
+    ],
+    "cons": [
+      "Compare free-plan and paid-plan limits before committing",
+      "Less suited to heavy ecommerce email",
+      "Design templates are intentionally simple"
+    ],
+    "program": {
+      "network": "In-house (Kit)",
+      "commission": "Reported: 30% recurring",
+      "cookie": "Reported 90 days",
+      "approval": "Reported as easy; confirm on their page",
+      "sourceUrl": "https://help.kit.com/en/articles/2502522-getting-started-as-a-kit-affiliate"
+    },
+    "facts": [
+      {
+        "text": "The Free plan supports up to 10,000 subscribers.",
+        "source": "https://kit.com/pricing"
+      },
+      {
+        "text": "Creator and Pro plans have a 14-day free trial with no credit card required.",
+        "source": "https://kit.com/pricing"
+      }
+    ],
+    "checked": "2026-12-12",
+    "pricingUrl": "https://kit.com/pricing"
+  },
+  {
+    "slug": "semrush",
+    "name": "Semrush",
+    "category": "marketing",
+    "homepage": "https://www.semrush.com/",
+    "tagline": "SEO and search-visibility toolkit.",
+    "bestFor": "Marketers and site owners who do regular keyword and competitor research.",
+    "summary": "Semrush is a marketing suite best known for keyword research, site audits, rank tracking and competitor analysis.",
+    "pros": [
+      "Broad SEO toolset in one subscription",
+      "Keyword and competitor research",
+      "Site audit features"
+    ],
+    "cons": [
+      "Priced for professionals; can be costly for hobby sites",
+      "Learning curve for beginners",
+      "Plan limits apply to projects and reports"
+    ],
+    "program": {
+      "network": "Impact",
+      "commission": "Reported: $200 per SEO-toolkit sale, other tiers vary, plus $10 per trial",
+      "cookie": "Reported 120 days",
+      "approval": "Application and approval via the network",
+      "sourceUrl": "https://affiliatehunting.com/programs/semrush"
+    },
+    "facts": [
+      {
+        "text": "Pricing is shown as plans with limits on websites to monitor and keywords to track; the compared plans are labelled Starter, Pro+ and Advanced.",
+        "source": "https://www.semrush.com/pricing/"
+      }
+    ],
+    "checked": "2026-12-12",
+    "pricingUrl": "https://www.semrush.com/pricing/"
+  }
+]

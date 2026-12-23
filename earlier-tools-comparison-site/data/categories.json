@@ -1,0 +1,61 @@
+[
+  {
+    "slug": "accounting",
+    "name": "Invoicing, accounting & payroll",
+    "blurb": "Tools to bill clients, track money and run payroll.",
+    "guide": {
+      "intro": "Start with what you actually need to do each week, then match the plan limits.",
+      "questions": [
+        "Do you only need to send invoices, or do you need full bookkeeping and reports? Entry plans cap things: FreshBooks Lite lists invoices to 5 clients and QuickBooks' Free tier lists 2 invoices a month.",
+        "Will an accountant need access? QuickBooks' paid plans list access for 2 accountants.",
+        "Do you pay anyone? Gusto's plans are priced per company plus per person.",
+        "How do your clients like to pay? FreshBooks lists cards, ACH, Apple Pay, Google Pay and Cash App Pay.",
+        "Are the headline prices promotional? Both FreshBooks and QuickBooks show a list price next to a discounted first-period price."
+      ]
+    }
+  },
+  {
+    "slug": "hosting",
+    "name": "Web hosting",
+    "blurb": "Where your website lives, from budget shared plans to managed cloud.",
+    "guide": {
+      "intro": "Hosting types differ in how much you manage yourself and how much it costs after the intro period.",
+      "questions": [
+        "Is your site WordPress? Kinsta's plans are counted in WordPress installs.",
+        "How technical are you? Cloudways asks you to pick a cloud provider, location and server size.",
+        "What does it cost after the first term? Hostinger's own page shows an intro price and a different renewal price.",
+        "Do you already have a site to move? Kinsta and Hostinger both list free migrations.",
+        "Do you need a domain too? Hostinger states a free domain on some plans ordered for a year or longer."
+      ]
+    }
+  },
+  {
+    "slug": "builders",
+    "name": "Website, store & funnel builders",
+    "blurb": "Platforms for building a site, an online store or a sales funnel.",
+    "guide": {
+      "intro": "Pick by what you are building: a store, a designed site, or a funnel with email and courses.",
+      "questions": [
+        "Are you selling products online? Shopify is built around that; its Basic plan lists card rates from 2.9% + 30 cents.",
+        "Do you want design control? Webflow has a free plan on a webflow.io subdomain so you can try before paying.",
+        "Do you want funnels, email and courses in one account? Systeme.io lists a free plan and 0% transaction fees on all plans.",
+        "Can you start free? Compare the free options before paying for anything.",
+        "What will it cost per month once you are live? Add the plan, apps and payment fees."
+      ]
+    }
+  },
+  {
+    "slug": "marketing",
+    "name": "Email & SEO marketing",
+    "blurb": "Tools for building an audience and getting found.",
+    "guide": {
+      "intro": "Match the tool to the job: building an email list, or researching search keywords.",
+      "questions": [
+        "How big is your list today? Kit's Free plan lists up to 10,000 subscribers; Systeme.io's lists 2,000 contacts.",
+        "Do you want to try before paying? Kit lists a 14-day free trial for Creator and Pro with no card.",
+        "Do you need keyword research and site audits? Semrush's plans are limited by websites monitored and keywords tracked.",
+        "Will you outgrow the free plan soon? Check the next plan's price now."
+      ]
+    }
+  }
+]

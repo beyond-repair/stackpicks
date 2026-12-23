@@ -1,0 +1,19 @@
+{
+  "name": "StackPicks",
+  "tagline": "Plain-English comparisons of the tools solo founders and freelancers use.",
+  "baseUrl": "https://adl-stackpicks.vercel.app",
+  "owner": "Atomic Dream Labs",
+  "contactEmail": "",
+  "adsenseClient": "",
+  "indexNowKey": "845985456af7c1e9cb0f45a60925cc3f",
+  "googleSiteVerification": "",
+  "bingSiteVerification": "",
+  "updated": "2026-12-12",
+  "ownProduct": {
+    "enabled": true,
+    "name": "Freelancer & Small Business Finance Kit",
+    "price": "$12",
+    "buyUrl": "",
+    "marketplaceUrl": ""
+  }
+}
